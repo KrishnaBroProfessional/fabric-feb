@@ -1,0 +1,37 @@
+{
+  "table": "payments_raw_ingestion_audit",
+  "columns": [
+    {
+      "name": "IngestionID",
+      "type": "string"
+    },
+    {
+      "name": "EventID",
+      "type": "string"
+    },
+    {
+      "name": "IngestionTimestamp",
+      "type": "timestamp"
+    },
+    {
+      "name": "SourceTopic",
+      "type": "string"
+    },
+    {
+      "name": "PartitionID",
+      "type": "int"
+    },
+    {
+      "name": "Offset",
+      "type": "long"
+    },
+    {
+      "name": "IngestionStatus",
+      "type": "string"
+    },
+    {
+      "name": "ErrorMessage",
+      "type": "string"
+    }
+  ]
+}

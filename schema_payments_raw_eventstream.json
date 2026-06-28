@@ -1,0 +1,93 @@
+{
+  "table": "payments_raw_eventstream",
+  "columns": [
+    {
+      "name": "EventID",
+      "type": "string"
+    },
+    {
+      "name": "EventGeneratedTime",
+      "type": "timestamp"
+    },
+    {
+      "name": "EventReceivedTime",
+      "type": "timestamp"
+    },
+    {
+      "name": "PaymentID",
+      "type": "string"
+    },
+    {
+      "name": "Channel",
+      "type": "string"
+    },
+    {
+      "name": "SourceSystem",
+      "type": "string"
+    },
+    {
+      "name": "CustomerID",
+      "type": "string"
+    },
+    {
+      "name": "BeneficiaryID",
+      "type": "string"
+    },
+    {
+      "name": "SenderAccountID",
+      "type": "string"
+    },
+    {
+      "name": "ReceiverAccountID",
+      "type": "string"
+    },
+    {
+      "name": "AmountRaw",
+      "type": "double"
+    },
+    {
+      "name": "CurrencyRaw",
+      "type": "string"
+    },
+    {
+      "name": "StatusCodeRaw",
+      "type": "string"
+    },
+    {
+      "name": "StatusMessageRaw",
+      "type": "string"
+    },
+    {
+      "name": "FailureReasonRaw",
+      "type": "string"
+    },
+    {
+      "name": "MerchantIDRaw",
+      "type": "string"
+    },
+    {
+      "name": "MerchantCategoryRaw",
+      "type": "string"
+    },
+    {
+      "name": "DeviceIDRaw",
+      "type": "string"
+    },
+    {
+      "name": "IPAddressRaw",
+      "type": "string"
+    },
+    {
+      "name": "GeoLocationRaw",
+      "type": "string"
+    },
+    {
+      "name": "AuthModeRaw",
+      "type": "string"
+    },
+    {
+      "name": "RawPayload",
+      "type": "string"
+    }
+  ]
+}

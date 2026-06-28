@@ -1,0 +1,29 @@
+{
+  "table": "payments_raw_error_bucket",
+  "columns": [
+    {
+      "name": "ErrorID",
+      "type": "string"
+    },
+    {
+      "name": "EventIDRaw",
+      "type": "string"
+    },
+    {
+      "name": "ReceivedPayload",
+      "type": "string"
+    },
+    {
+      "name": "ErrorCategory",
+      "type": "string"
+    },
+    {
+      "name": "ErrorDetails",
+      "type": "string"
+    },
+    {
+      "name": "ErrorTimestamp",
+      "type": "timestamp"
+    }
+  ]
+}
